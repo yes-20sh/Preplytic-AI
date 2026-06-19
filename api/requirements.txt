@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+mypy
+python-dotenv
+strawberry-graphql[fastapi]
+taskipy
+sqlalchemy[asyncio]
+python-dotenv
+langchain
+langchain-openai
+langchain-google-genai
+ruff
